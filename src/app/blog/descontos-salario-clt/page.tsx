@@ -492,6 +492,7 @@ export default function DescontosSalarioCltPage() {
 
         <ContentRelatedLinks
           links={[
+            { label: "Calculadora de salário líquido", href: "/" },
             { label: "Tabela INSS 2026", href: "/tabela-inss-2026" },
             { label: "Tabela IRRF 2026", href: "/tabela-irrf-2026" },
             {
